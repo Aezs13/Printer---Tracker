@@ -1,0 +1,4 @@
+.vercel
+node_modules
+git add .gitignore
+git commit -m "Ignore node_modules"
